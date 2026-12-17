@@ -1,0 +1,47 @@
+{
+  "panel": {
+    "title": "Pending updates",
+    "check": "Check all now",
+    "check_source": "Check {source} now",
+    "refresh_repositories": "Refresh repositories",
+    "refresh_terminal_error": "Could not complete the refresh. Press Enter to close.",
+    "settings": "Plugin settings",
+    "never_checked": "Waiting for the first check",
+    "last_checked": "Last checked {date} · {time}",
+    "packages": {
+      "one": "{count} update",
+      "other": "{count} updates"
+    },
+    "expand": "Show packages",
+    "collapse": "Hide packages",
+    "page": "{page} / {total}",
+    "previous_page": "Previous page",
+    "next_page": "Next page",
+    "update": "Update",
+    "update_tooltip": "Review and apply updates in a terminal",
+    "launch_error": "Could not launch the terminal.",
+    "terminal_error": "The update failed or is already running. Press Enter to close.",
+    "zypper_unsupported": "Use your distribution’s upgrade method for Zypper packages.",
+    "date_format": "%Y-%m-%d"
+  },
+  "status": {
+    "checking": "Checking…",
+    "disabled": "Disabled",
+    "error": "Check failed",
+    "missing": "Not installed"
+  },
+  "settings": {
+    "interval": {
+      "label": "Check interval (minutes)",
+      "description": "Minutes between automatic checks."
+    },
+    "flatpak": {
+      "label": "Include Flatpak",
+      "description": "Count pending updates for Flatpak apps and runtimes."
+    },
+    "icon": {
+      "label": "Widget icon",
+      "description": "Choose an icon from Noctalia’s catalog. The default uses the openSUSE logo or a box."
+    }
+  }
+}
